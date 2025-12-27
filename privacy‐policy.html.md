@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Privacy Policy - Raghul Brother’s</title>
+    Privacy Policy - Raghul Brother’s
 </head>
 <body style="font-family: Arial; max-width: 900px; margin: auto; padding: 20px;">
     <h1>Privacy Policy</h1>
